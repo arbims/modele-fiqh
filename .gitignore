@@ -1,0 +1,36 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environnement
+.env
+.env.local
+*.env
+
+# Modèle entraîné (trop lourd pour Git)
+outputs/
+*.safetensors
+*.bin
+
+# Cache Hugging Face
+.cache/
+~/.cache/huggingface/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
